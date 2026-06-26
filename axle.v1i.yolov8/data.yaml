@@ -1,0 +1,6 @@
+path: C:\Users\Venkatesh_vangala\practices\axle-train_v1\axle.v1i.yolov8
+train: train/images
+val: valid/images
+nc: 1
+names:
+- axle

@@ -1,0 +1,9 @@
+opencv-python
+tqdm
+Pillow
+imagehash
+# Label Studio export + training pipeline
+requests
+pyyaml
+ultralytics
+label-studio-sdk
